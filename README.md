@@ -1,6 +1,6 @@
 # Humanizer Pro
 
-Humanizer Pro is a local English copy editor built on LiquidAI’s LFM3-1.7B-Base. The current release reached **39/57 (68.4%)** on the repeated English benchmark, compared with **34/57 (59.6%)** for the 27 November release. [Verified model](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/e1c9ba1f687b8c914e32b667f747e3e463e0989d) · [Full evaluation](lfm3/round2/RESULTS.md)
+Humanizer Pro is a local English copy editor built on LiquidAI’s LFM3-1.7B-Base. The current release reached **41/57 (71.9%)** on the repeated English benchmark, compared with **34/57 (59.6%)** for the 27 November release. On twelve new passages, the two releases passed **4/12** and **6/12**, respectively. [Verified model](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/298e97d57a9e380b5a24cdf8f7a2f798b7c281ea) · [Full evaluation](lfm3/round2/RESULTS.md)
 
 ## Run the published editor
 
@@ -8,25 +8,28 @@ Use a CUDA-enabled Python 3.12 environment. The commands below use the exact mea
 
 ```sh
 python -m pip install huggingface_hub
-hf download Tdamre/LFM3-1.7B-Humanizer-Pro --revision e1c9ba1f687b8c914e32b667f747e3e463e0989d --local-dir humanizer-model
+hf download Tdamre/LFM3-1.7B-Humanizer-Pro --revision 298e97d57a9e380b5a24cdf8f7a2f798b7c281ea --local-dir humanizer-model
 cd humanizer-model
 python -m pip install -r requirements.txt
 python humanize.py example-input.txt --output rewrite.txt
 ```
 
-Use a UTF-8 English file of 100–3,500 words and choose a new output filename. The first run downloads the pinned base model and classifier dependencies. To sample another edit, add `--seed 28151`. [Model card](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/e1c9ba1f687b8c914e32b667f747e3e463e0989d)
+Use a UTF-8 English file of 100–3,500 words and choose a new output filename. The first run downloads the pinned base model and classifier dependencies. To sample another edit, add `--seed 28151`. [Model card](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/298e97d57a9e380b5a24cdf8f7a2f798b7c281ea)
 
 ## Benchmark results
 
-A pass requires GPTZero to report 100% human document probability and Pangram to report unqualified 100% human coverage on the same returned text. The three LFM3 generator adapters come from the previous release. The improvement in this configuration comes from its local selection of the returned rewrite.
+A pass requires GPTZero to report 100% human document probability and Pangram to report unqualified 100% human coverage on the same returned text. The editor can select drafts from a new rank-64 adapter that combines a verified human-reference continuation with earlier voice and feedback updates. A local classifier and a source-register score choose the returned text. [40-pass alternative](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/a3809541d212ac7ee56314cbf009536870d59125)
 
-| Panel | Current release | Previous release |
-| --- | ---: | ---: |
-| Historical benchmark | 13/25 | 9/25 |
-| First comparison | 14/16 | 14/16 |
-| Previously reserved confirmation | 12/16 | 11/16 |
+| Panel | Current release | 40-pass alternative | 27 November release |
+| --- | ---: | ---: | ---: |
+| Historical benchmark | 14/25 | 13/25 | 9/25 |
+| First comparison | 15/16 | 15/16 | 14/16 |
+| Previously reserved confirmation | 12/16 | 12/16 | 11/16 |
+| New prospective passages | 4/12 | 5/12 | 6/12 |
 
-**Factual accuracy.** The current release retained **23/60** prespecified source facts on the twelve original fact-checked passages. The previous release retained **26/60**. [Fact checks](lfm3/round2/evidence/facts.json) · [Previous three-seed benchmark](lfm3/joint/RESULTS.md)
+**Repeated runs.** On the same six source-hash-selected passages, this configuration passed 4/6 at its default seed and 2/6 at seed 28151, for 6/12 repeated attempts. The previous release passed 3/6 and 1/6 at those seeds. [Per-seed results](lfm3/round2/evidence/seeds.json)
+
+**Factual accuracy.** The current release retained **22/60** prespecified source facts on the twelve original fact-checked passages. The previous release retained **26/60**. On six new authored passages the figures were **11/30** and **13/30**. [Fact checks](lfm3/round2/evidence/facts.json) · [Previous three-seed benchmark](lfm3/joint/RESULTS.md)
 
 ## Earlier releases
 

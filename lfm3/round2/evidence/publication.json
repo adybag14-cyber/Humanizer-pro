@@ -1,12 +1,12 @@
 {
   "repo": "Tdamre/LFM3-1.7B-Humanizer-Pro",
-  "revision": "e1c9ba1f687b8c914e32b667f747e3e463e0989d",
-  "tag": "v2026.11.28-joint-39-of-57",
-  "manifest_files": 50,
+  "revision": "298e97d57a9e380b5a24cdf8f7a2f798b7c281ea",
+  "tag": "v2026.11.28-joint-41-of-57",
+  "manifest_files": 66,
   "public_cli": {
     "matches": true,
-    "sha256": "234aa8869bc35f46b721916b75e1c67b55fbadcbb61fb8235180dafad2bbd301",
-    "words": 198,
-    "elapsed_seconds": 152.7
+    "sha256": "ad2de0dc9c06bdab27c3290e4d0282f295a362c2d4fbc64329e90cc8a411c6ba",
+    "words": 177,
+    "elapsed_seconds": 144.8
   }
 }

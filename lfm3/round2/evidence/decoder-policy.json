@@ -1,4 +1,15 @@
 {
   "weight": 0.7,
-  "fidelity": 0
+  "register_strength": 0.08,
+  "branches": [
+    {
+      "candidate": "fused",
+      "folder": "extra-fused",
+      "seed": 28581,
+      "rounds": 2,
+      "bank": "gold-demonstrations.json"
+    }
+  ],
+  "compare_new": true,
+  "branch_margin": 0.035
 }

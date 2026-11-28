@@ -1,0 +1,396 @@
+{
+  "method": "r-fused-tight",
+  "sources": 6,
+  "previous_joint_by_seed": {
+    "27183": 3,
+    "28151": 1
+  },
+  "joint_by_seed": {
+    "27183": 4,
+    "28151": 2
+  },
+  "joint_attempts": 6,
+  "attempts": 12,
+  "sources_with_any_joint": 4,
+  "cases": [
+    {
+      "key": "wiki",
+      "group": "old",
+      "source_sha256": "77dd1e8bcd153ac271a55f130298065b2bd689b4b6db06f3a6d2ce221521fd9d",
+      "challenger": {
+        "27183": {
+          "sha256": "067968449729b2b6a4418ffd56908d78184b7596586fc7f5eb2aed16dce7c80a",
+          "word_count": 207,
+          "g": 0,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 100,
+              "mixed": 0,
+              "human": 0
+            },
+            "observed_at": "2026-11-27T21:50:41.834Z"
+          },
+          "p": 0,
+          "p_metadata": {
+            "reading": "AI Generated\n210\nwords scanned\nPangram\n4.1\nWe believe that this entire text is AI.\n100\nof this text is\nAI",
+            "human_coverage_percent": 0,
+            "observed_at": "2026-11-27T21:50:43.318Z"
+          },
+          "joint": false
+        },
+        "28151": {
+          "sha256": "716a2c52fe478c8c4b1e6690256a6ae68ae6756754009bfa9a68d0cc349ac06d",
+          "word_count": 162,
+          "g": 35,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 65,
+              "mixed": 0,
+              "human": 35
+            },
+            "observed_at": "2026-11-27T23:30:46.591Z"
+          },
+          "p": 0,
+          "p_metadata": {
+            "reading": "AI Generated\n161\nwords scanned\nPangram\n4.1\nWe believe that this entire text is AI.\n100\nof this text is\nAI",
+            "human_coverage_percent": 0,
+            "observed_at": "2026-11-27T23:30:46.655Z"
+          },
+          "joint": false
+        }
+      },
+      "previous": {
+        "27183": {
+          "sha256": "067968449729b2b6a4418ffd56908d78184b7596586fc7f5eb2aed16dce7c80a",
+          "gptzero_human": 0,
+          "pangram_human": 0,
+          "joint": false
+        },
+        "28151": {
+          "sha256": "716a2c52fe478c8c4b1e6690256a6ae68ae6756754009bfa9a68d0cc349ac06d",
+          "gptzero_human": 35,
+          "pangram_human": 0,
+          "joint": false
+        }
+      }
+    },
+    {
+      "key": "bread",
+      "group": "old",
+      "source_sha256": "99e3aaa6aeaa64e111eb4be4e9d3faded526943dee214e92973920325829a01d",
+      "challenger": {
+        "27183": {
+          "sha256": "69a076dc80f469ee3d88961e917f6150403256fc019b3dd91768f8caf57d80ae",
+          "word_count": 226,
+          "g": 100,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 0,
+              "mixed": 0,
+              "human": 100
+            },
+            "observed_at": "2026-11-28T10:44:16.561Z"
+          },
+          "p": 0,
+          "p_metadata": {
+            "reading": "AI Generated\n226\nwords scanned\nPangram\n4.1\nWe believe that this entire text is AI.\n100\nof this text is\nAI",
+            "human_coverage_percent": 0,
+            "observed_at": "2026-11-28T10:44:54.424Z"
+          },
+          "joint": false
+        },
+        "28151": {
+          "sha256": "929a3a73d0113a8b7126258a547b90af84825cf37a6fc98fd02d7bda17309da7",
+          "word_count": 225,
+          "g": 96,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 4,
+              "mixed": 0,
+              "human": 96
+            },
+            "observed_at": "2026-11-27T23:27:13.357Z"
+          },
+          "p": 0,
+          "p_metadata": {
+            "reading": "AI Generated\n225\nwords scanned\nPangram\n4.1\nWe believe that this entire text is AI.\n100\nof this text is\nAI",
+            "human_coverage_percent": 0,
+            "observed_at": "2026-11-27T23:27:06.362Z"
+          },
+          "joint": false
+        }
+      },
+      "previous": {
+        "27183": {
+          "sha256": "3f07e25c7330f3c839da4ee99441983d1c441e910c6e38eae7379458fc199266",
+          "gptzero_human": 0,
+          "pangram_human": 0,
+          "joint": false
+        },
+        "28151": {
+          "sha256": "929a3a73d0113a8b7126258a547b90af84825cf37a6fc98fd02d7bda17309da7",
+          "gptzero_human": 96,
+          "pangram_human": 0,
+          "joint": false
+        }
+      }
+    },
+    {
+      "key": "mural",
+      "group": "old",
+      "source_sha256": "cf5a215fcf3f3c6a5f420c6865aa7d10960d788f27e074319b1cc2da8d121fa1",
+      "challenger": {
+        "27183": {
+          "sha256": "15b88bc9d6ed94841e4d85bcd324077af0e6c614f0e53ac6eedc819d5f677a91",
+          "word_count": 203,
+          "g": 100,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 0,
+              "mixed": 0,
+              "human": 100
+            },
+            "observed_at": "2026-11-27T21:50:06.162Z"
+          },
+          "p": 100,
+          "p_metadata": {
+            "reading": "Human Written\n204\nwords scanned\nPangram\n4.1\nWe believe that this entire text is human-written.\n100\nof this text is\nHuman Written",
+            "human_coverage_percent": 100,
+            "observed_at": "2026-11-27T21:50:04.740Z"
+          },
+          "joint": true
+        },
+        "28151": {
+          "sha256": "538a7d9f9da305f48400a30c3dd1d55c91b25c9e93e43f2a8b6c2d26978070c7",
+          "word_count": 182,
+          "g": 100,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 0,
+              "mixed": 0,
+              "human": 100
+            },
+            "observed_at": "2026-11-27T23:27:29.590Z"
+          },
+          "p": 100,
+          "p_metadata": {
+            "reading": "Human Written\n183\nwords scanned\nPangram\n4.1\nWe believe that this entire text is human-written.\n100\nof this text is\nHuman Written",
+            "human_coverage_percent": 100,
+            "observed_at": "2026-11-27T23:27:28.933Z"
+          },
+          "joint": true
+        }
+      },
+      "previous": {
+        "27183": {
+          "sha256": "15b88bc9d6ed94841e4d85bcd324077af0e6c614f0e53ac6eedc819d5f677a91",
+          "gptzero_human": 100,
+          "pangram_human": 100,
+          "joint": true
+        },
+        "28151": {
+          "sha256": "538a7d9f9da305f48400a30c3dd1d55c91b25c9e93e43f2a8b6c2d26978070c7",
+          "gptzero_human": 100,
+          "pangram_human": 100,
+          "joint": true
+        }
+      }
+    },
+    {
+      "key": "c-tickets",
+      "group": "check",
+      "source_sha256": "e679309d926a1caeb495afdeab8a13f3265d407630b52a6b0aa542358ae8012d",
+      "challenger": {
+        "27183": {
+          "sha256": "ab863b00f9d155a703856e989bbc97cead77a1d682e2cc8b460a3fd2228c64cf",
+          "word_count": 201,
+          "g": 100,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 0,
+              "mixed": 0,
+              "human": 100
+            },
+            "observed_at": "2026-11-27T21:54:46.313Z"
+          },
+          "p": 100,
+          "p_metadata": {
+            "reading": "Human Written\n201\nwords scanned\nPangram\n4.1\nWe believe that this entire text is human-written.\n100\nof this text is\nHuman Written",
+            "human_coverage_percent": 100,
+            "observed_at": "2026-11-27T22:01:51.693Z"
+          },
+          "joint": true
+        },
+        "28151": {
+          "sha256": "cc03dbd5cdbbd120e646f70d52835673f1cd14acaa1e57bed9636eb74565f80e",
+          "word_count": 196,
+          "g": 99,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 1,
+              "mixed": 0,
+              "human": 99
+            },
+            "observed_at": "2026-11-27T23:38:15.259Z"
+          },
+          "p": 100,
+          "p_metadata": {
+            "reading": "Human Written\n197\nwords scanned\nPangram\n4.1\nWe believe that this entire text is human-written.\n100\nof this text is\nHuman Written",
+            "human_coverage_percent": 100,
+            "observed_at": "2026-11-27T23:38:15.419Z"
+          },
+          "joint": false
+        }
+      },
+      "previous": {
+        "27183": {
+          "sha256": "16cc446e1c14dc37dde30e344515758df4bbf4df300aa2e296c0c42fa1bef1b2",
+          "gptzero_human": 0,
+          "pangram_human": 100,
+          "joint": false
+        },
+        "28151": {
+          "sha256": "cc03dbd5cdbbd120e646f70d52835673f1cd14acaa1e57bed9636eb74565f80e",
+          "gptzero_human": 99,
+          "pangram_human": 100,
+          "joint": false
+        }
+      }
+    },
+    {
+      "key": "c-gauge",
+      "group": "check",
+      "source_sha256": "5f4c32706cabe6024d8611077826e5400e9ba75530f21b14f4d8975bdf47fcac",
+      "challenger": {
+        "27183": {
+          "sha256": "ec2fbbd1e40a99e9322eaee7c30fbbd88a48c3819be0efd839c45fc4ce7498eb",
+          "word_count": 180,
+          "g": 100,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 0,
+              "mixed": 0,
+              "human": 100
+            },
+            "observed_at": "2026-11-27T21:57:22.721Z"
+          },
+          "p": 100,
+          "p_metadata": {
+            "reading": "Human Written\n183\nwords scanned\nPangram\n4.1\nWe believe that this entire text is human-written.\n100\nof this text is\nHuman Written",
+            "human_coverage_percent": 100,
+            "observed_at": "2026-11-27T22:05:16.695Z"
+          },
+          "joint": true
+        },
+        "28151": {
+          "sha256": "01d1217e861c2348c682beaecf3f2cca9e38c645b1317372712cb75d635a4a8b",
+          "word_count": 175,
+          "g": 100,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 0,
+              "mixed": 0,
+              "human": 100
+            },
+            "observed_at": "2026-11-27T23:29:23.685Z"
+          },
+          "p": 100,
+          "p_metadata": {
+            "reading": "Human Written\n177\nwords scanned\nPangram\n4.1\nWe believe that this entire text is human-written.\n100\nof this text is\nHuman Written",
+            "human_coverage_percent": 100,
+            "observed_at": "2026-11-27T23:29:23.055Z"
+          },
+          "joint": true
+        }
+      },
+      "previous": {
+        "27183": {
+          "sha256": "ec2fbbd1e40a99e9322eaee7c30fbbd88a48c3819be0efd839c45fc4ce7498eb",
+          "gptzero_human": 100,
+          "pangram_human": 100,
+          "joint": true
+        },
+        "28151": {
+          "sha256": "3a365a43cb2748d28ba59647075aea9175750d3bf6cad5915a106f3036e14ae9",
+          "gptzero_human": 99,
+          "pangram_human": 100,
+          "joint": false
+        }
+      }
+    },
+    {
+      "key": "c-parcels",
+      "group": "check",
+      "source_sha256": "4fb56f12b693f3ffc40f7d412b595cc9349707a6dde957043c65b2745f4d85c6",
+      "challenger": {
+        "27183": {
+          "sha256": "e5e5cf960f12d89369ec58552194f0c5fc889e0330c129662f76caecacc5f3ad",
+          "word_count": 171,
+          "g": 100,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 0,
+              "mixed": 0,
+              "human": 100
+            },
+            "observed_at": "2026-11-27T22:49:11.002Z"
+          },
+          "p": 100,
+          "p_metadata": {
+            "reading": "Human Written\n173\nwords scanned\nPangram\n4.1\nWe believe that this entire text is human-written.\n100\nof this text is\nHuman Written",
+            "human_coverage_percent": 100,
+            "observed_at": "2026-11-27T22:55:35.797Z"
+          },
+          "joint": true
+        },
+        "28151": {
+          "sha256": "22431ed6d0c62eec0e1b3bb676034a79f0a52476bb9cf05718067ec56086ed26",
+          "word_count": 187,
+          "g": 99,
+          "g_metadata": {
+            "model": "5.0b",
+            "document_percent": {
+              "ai": 1,
+              "mixed": 0,
+              "human": 99
+            },
+            "observed_at": "2026-11-27T23:31:23.677Z"
+          },
+          "p": 0,
+          "p_metadata": {
+            "reading": "AI Generated\n187\nwords scanned\nPangram\n4.1\nWe believe that this entire text is AI.\n100\nof this text is\nAI",
+            "human_coverage_percent": 0,
+            "observed_at": "2026-11-27T23:31:23.739Z"
+          },
+          "joint": false
+        }
+      },
+      "previous": {
+        "27183": {
+          "sha256": "e5e5cf960f12d89369ec58552194f0c5fc889e0330c129662f76caecacc5f3ad",
+          "gptzero_human": 100,
+          "pangram_human": 100,
+          "joint": true
+        },
+        "28151": {
+          "sha256": "22431ed6d0c62eec0e1b3bb676034a79f0a52476bb9cf05718067ec56086ed26",
+          "gptzero_human": 99,
+          "pangram_human": 0,
+          "joint": false
+        }
+      }
+    }
+  ],
+  "public_summary": "On the same six source-hash-selected passages, this configuration passed 4/6 at its default seed and 2/6 at seed 28151, for 6/12 repeated attempts. The previous release passed 3/6 and 1/6 at those seeds."
+}
