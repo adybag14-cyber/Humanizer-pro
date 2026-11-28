@@ -1,34 +1,32 @@
 # Humanizer Pro
 
-Humanizer Pro is a local English copy editor built on LiquidAI’s LFM3-1.7B-Base. The current release uses three trained adapters to generate candidate rewrites. A local ranker selects one to return. At the default settings, **34 of 57 rewrites (59.6%) received a 100% human reading from both GPTZero and Pangram**, up from **18 of 57 (31.6%)** for the starting model. [Download the verified release](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/2cde52c70bd4e10d48cd66048828facb92560db5) · [Read the full evaluation](lfm3/joint/RESULTS.md)
+Humanizer Pro is a local English copy editor built on LiquidAI’s LFM3-1.7B-Base. The current release reached **39/57 (68.4%)** on the repeated English benchmark, compared with **34/57 (59.6%)** for the 27 November release. [Verified model](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/e1c9ba1f687b8c914e32b667f747e3e463e0989d) · [Full evaluation](lfm3/round2/RESULTS.md)
 
 ## Run the published editor
 
-Use a CUDA-enabled Python 3.12 environment. These commands download the exact release used in the benchmark and run its included example.
+Use a CUDA-enabled Python 3.12 environment. The commands below use the exact measured revision.
 
 ```sh
 python -m pip install huggingface_hub
-hf download Tdamre/LFM3-1.7B-Humanizer-Pro --revision 2cde52c70bd4e10d48cd66048828facb92560db5 --local-dir humanizer-model
+hf download Tdamre/LFM3-1.7B-Humanizer-Pro --revision e1c9ba1f687b8c914e32b667f747e3e463e0989d --local-dir humanizer-model
 cd humanizer-model
 python -m pip install -r requirements.txt
 python humanize.py example-input.txt --output rewrite.txt
 ```
 
-For your own edit, replace `example-input.txt` with a UTF-8 English text file of 100–3,500 words and choose a new output filename. The first run downloads the pinned base model and local classifiers. The default settings reproduce the benchmark configuration. To sample another rewrite, add `--seed 28151`. [Model card and inference settings](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/blob/2cde52c70bd4e10d48cd66048828facb92560db5/README.md)
+Use a UTF-8 English file of 100–3,500 words and choose a new output filename. The first run downloads the pinned base model and classifier dependencies. To sample another edit, add `--seed 28151`. [Model card](https://huggingface.co/Tdamre/LFM3-1.7B-Humanizer-Pro/tree/e1c9ba1f687b8c914e32b667f747e3e463e0989d)
 
 ## Benchmark results
 
-A passage passes when GPTZero reports 100% human document probability and Pangram reports 100% human text coverage **on the same returned rewrite**. The first two sets informed model selection. The 16 confirmation passages were held back, and the output hashes were recorded before reviewing their scores.
+A pass requires GPTZero to report 100% human document probability and Pangram to report unqualified 100% human coverage on the same returned text. The three LFM3 generator adapters come from the previous release. The improvement in this configuration comes from its local selection of the returned rewrite.
 
-| Configuration | Historical set | First comparison | Reserved confirmation | Total |
-| --- | ---: | ---: | ---: | ---: |
-| Starting model | 5/25 | 8/16 | 5/16 | 18/57 |
-| Two-adapter release | 9/25 | 13/16 | 10/16 | 32/57 |
-| **Published three-adapter release** | **9/25** | **14/16** | **11/16** | **34/57** |
+| Panel | Current release | Previous release |
+| --- | ---: | ---: |
+| Historical benchmark | 13/25 | 9/25 |
+| First comparison | 14/16 | 14/16 |
+| Previously reserved confirmation | 12/16 | 11/16 |
 
-**Repeated runs.** On six fixed passages, the published model passed 3/6 at its default seed, 1/6 at the first alternate seed and 3/6 at a follow-up seed. That gives **7/18 successful runs (38.9%)**. Four of the six passages passed at least once. [Per-passage detector readings](lfm3/joint/evidence/detector-readings.json) · [Per-seed results](lfm3/joint/evidence/seeds-voice-mix.json)
-
-**Factual accuracy.** Across 12 reviewed passages, the published model retained **26 of 60** prespecified details. The starting model retained **31 of 60**. A parcel-desk rewrite earned 100% from both detectors while changing the opening hours and Saturday arrangements. Check operational details, names and numbers against the source before using a rewrite. [Fact checks and scorecard](lfm3/joint/evidence/benchmark-summary.json) · [Two additional inputs and their exact rewrites](lfm3/joint/evidence/post-release-smoke.json)
+**Factual accuracy.** The current release retained **23/60** prespecified source facts on the twelve original fact-checked passages. The previous release retained **26/60**. [Fact checks](lfm3/round2/evidence/facts.json) · [Previous three-seed benchmark](lfm3/joint/RESULTS.md)
 
 ## Earlier releases
 

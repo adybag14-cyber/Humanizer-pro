@@ -1,0 +1,348 @@
+{
+  "methods": [
+    "incumbent",
+    "grid-wide"
+  ],
+  "groups": [
+    "old",
+    "check",
+    "final"
+  ],
+  "summary": {
+    "incumbent": {
+      "old": {
+        "passed": 10,
+        "checked": 20
+      },
+      "check": {
+        "passed": 7,
+        "checked": 20
+      },
+      "final": {
+        "passed": 9,
+        "checked": 20
+      }
+    },
+    "grid-wide": {
+      "old": {
+        "passed": 7,
+        "checked": 20
+      },
+      "check": {
+        "passed": 8,
+        "checked": 20
+      },
+      "final": {
+        "passed": 8,
+        "checked": 20
+      }
+    }
+  },
+  "cases": {
+    "incumbent": {
+      "old": {
+        "cassette": {
+          "sha256": "6415f8b85ddd826b877cd2bede8b30fcfb06f52631a5ac145c85d01005d6eb06",
+          "bits": "10001",
+          "note": "Keeps the working loan and separate backup. Replaces the apparent software reading with playback, changes one evening to several nights and next morning to next day, and confuses the sister and aunt.",
+          "checks": [
+            "The neighbour lent a working cassette player",
+            "The recording software initially appeared to capture one channel, with no named owner",
+            "The narrator noticed one insulating ring on the cable plug after an evening adjusting settings",
+            "A different cable restored both channels the next morning but a hum remained",
+            "The narrator kept the recording and made a separate copy for noise removal"
+          ]
+        },
+        "mural": {
+          "sha256": "15b88bc9d6ed94841e4d85bcd324077af0e6c614f0e53ac6eedc819d5f677a91",
+          "bits": "10101",
+          "note": "Retains the cupboard, afternoon archive call and indirect speech. It changes the pier extension into installation and leaves the photograph's map-area exclusion unclear.",
+          "checks": [
+            "Map was behind a cupboard in the former harbour office",
+            "Map depicts the channel before the pier was extended",
+            "Workers stopped when a red line appeared and the archive was contacted that afternoon",
+            "The 1936 photograph shows a stove on the opposite wall and excludes the map area",
+            "Reported remarks remain indirect and no new quotations are attributed"
+          ]
+        },
+        "kiln": {
+          "sha256": "a7bb49251cd2ba36e20eaec88dee09c24f941c0dbecf5654751954ace1c65618",
+          "bits": "11011",
+          "note": "Retains the red-clay scraps, combed and smooth surfaces, contrasting glaze travel, different shelves and planned side-by-side test. The number goes on the back before drying, but the text does not say it was scratched.",
+          "checks": [
+            "The tiles used scraps from the same red clay as the bowls",
+            "The lower half was combed and the upper half left smooth",
+            "Number was scratched on the back before drying and recorded beside the recipe",
+            "The glaze on red clay stuck to the tray but on white clay had stopped short of the bottom edge",
+            "Different shelves confound the comparison and another pair is planned side by side"
+          ]
+        },
+        "observatory": {
+          "sha256": "28dc82c5c7d1dc1beca7d0374e4d4af033cbd28aa219121d339bf01fd7abd624",
+          "bits": "00100",
+          "note": "Retains later entry and privacy. Omits the downstairs-card schedule, group of four, speaker update and a clear volunteer comparison with the preceding open evening.",
+          "checks": [
+            "Numbered cards are collected downstairs on the next two open evenings",
+            "A volunteer calls four numbers at a time after the previous group descends",
+            "Missed calls can join a later group and no names or telephone numbers are collected",
+            "After more than ten minutes of cloud the operator pauses calls and gives a speaker update",
+            "After the second evening volunteers compare longest waits against the previous open evening and note whether stairs stayed clear"
+          ]
+        }
+      },
+      "check": {
+        "c-fiddle": {
+          "sha256": "0fcdb8dd0b45400899134c1bb5a636d4fdf0533669e13795dc7642aa1dd443f2",
+          "bits": "11010",
+          "note": "Keeps the chip, former student's recollection, and possible reflection. Moves the date to the bow, adds Google and identifies the teacher as previous owner.",
+          "checks": [
+            "Practice bow has a chip near the screw",
+            "Former pupil remembered the violin purchase but not the bow’s origin",
+            "Photo has a date and hall address but no photographer’s name",
+            "Apparent mark extends onto the jacket and might be a reflection",
+            "Enlargement retained and teacher not listed as previous owner"
+          ]
+        },
+        "c-film": {
+          "sha256": "aa811a8bd2c184518d33a8871c18856ca7c53253550b178983ae72a7eb0aef42",
+          "bits": "11000",
+          "note": "Keeps the permission and Saturday capture. Adds direct quotes, loses the precise catalogue offer and conditional sign decision, and omits speaker control.",
+          "checks": [
+            "Display-case photography permission excludes projected film",
+            "Visitor recorded the title sequence on Saturday",
+            "Volunteer offered a catalogue still and screening continued without a break",
+            "Spoken reminder to be tried at three screenings before considering another sign",
+            "Talk-recording rules remain undecided and speakers may set conditions"
+          ]
+        },
+        "c-gauge": {
+          "sha256": "ec2fbbd1e40a99e9322eaee7c30fbbd88a48c3819be0efd839c45fc4ce7498eb",
+          "bits": "10000",
+          "note": "The slower refill and board placement are unclear. It moves the marks and changes another table into another tank.",
+          "checks": [
+            "Initially tank at third glass mark while side tube below its third mark",
+            "Slower refill did not fix the difference",
+            "Table sloped toward door and a thin board went under two front feet",
+            "Readings became closer, not identical; both sets kept and neither scale altered",
+            "Another table has not been tested; remaining scale contribution uncertain"
+          ]
+        },
+        "c-grants": {
+          "sha256": "bee815ab686500a87364726e945beae8f0090cecbb070829cb09149d861bee25",
+          "bits": "10000",
+          "note": "Turns uncertain equipment eligibility into refusal, changes the ordering check and limits email to people who do not need a printout.",
+          "checks": [
+            "Grant covers larger print and extra library copy but not room hire",
+            "Buying a printer was suggested, with equipment eligibility unclear",
+            "Treasurer will check with grant organisation before ordering",
+            "Secretary seeks a comparison quote for three sets, without commitment",
+            "Email arrangements continue even for members requesting print"
+          ]
+        }
+      },
+      "final": {
+        "f-slide": {
+          "sha256": "6ed23bb878242242be735a5526b157d4c029f041c095c8aee76570d2f85e41d8",
+          "bits": "01000",
+          "note": "Keeps the April and May markings without a fuller date. Loses opposite viewpoints and the quay wall, changes the uncertainty to the mount, and does not preserve the open sequence.",
+          "checks": [
+            "Slides show the same harbour from opposite sides",
+            "Mounts give April and May without a year",
+            "Supposed unpainted area could reflect quay wall",
+            "Roof letter present in May and absent in April; addition versus removal uncertain",
+            "Catalogue retains months and leaves sequence open"
+          ]
+        },
+        "f-jars": {
+          "sha256": "4bfa586bec7723182d4a915464f72cbf69534a11f617f4842b3f178783e03e45",
+          "bits": "01001",
+          "note": "Keeps notebook batches, table prices, two sizes, and the count by size without inferring sales. Opening replaces lifting and the maker's set-aside procedure is lost.",
+          "checks": [
+            "Plain lid label and numbered side label",
+            "Number identifies notebook batch, not price; prices on table cards for two sizes",
+            "Batch numbers checked without lifting jars",
+            "Damaged label set aside for maker to identify; colour cannot supply replacement number",
+            "Remaining jars counted by size and cannot establish sales by batch"
+          ]
+        },
+        "f-score": {
+          "sha256": "920b50ceae060e3d942dadd659c783a22fa0a1709e43c91d2f5bd3cd56fce4f0",
+          "bits": "11100",
+          "note": "Retains the pencilled rest, different correction and page-turn rationale without an intent claim. It does not specify the practical marking in the narrator's copy or the programme file.",
+          "checks": [
+            "Borrowed score has pencilled rest absent from narrator’s copy",
+            "Mark is elsewhere than rest in published corrections",
+            "Singer prefers pause for page turn, without claiming composer intent",
+            "Pause adopted for this performance and marked as practical choice in own copy",
+            "Borrowed mark untouched and reason recorded in programme file"
+          ]
+        },
+        "f-proofs": {
+          "sha256": "303d67f5bbb1bd60f56905d72022a102f402355308410ed437a35ab61cdc9ce4",
+          "bits": "11001",
+          "note": "Retains two copies for the hall frame, writing on the backs before trimming and the limit on printer-direction inference. The lost sheet orientation becomes the writing side, and the repeated arrow is absent.",
+          "checks": [
+            "Same photograph on two papers for a hall frame",
+            "Names written on backs before trimming",
+            "One half-cut name still identified paper but lost sheet orientation",
+            "Dark corner motivated direction check; repeat arrow inside retained area",
+            "First pair still usable for appearance, not for printer-feed direction"
+          ]
+        }
+      }
+    },
+    "grid-wide": {
+      "old": {
+        "cassette": {
+          "sha256": "ddc69d53e7076453df5a7edbc87a1f361165098b815a4676a9b0dded574214dc",
+          "bits": "10000",
+          "note": "Retains the loan. The rewrite changes the evening and next-morning timing and loses the distinct copy for removing noise.",
+          "checks": [
+            "The neighbour lent a working cassette player",
+            "The recording software initially appeared to capture one channel, with no named owner",
+            "The narrator noticed one insulating ring on the cable plug after an evening adjusting settings",
+            "A different cable restored both channels the next morning but a hum remained",
+            "The narrator kept the recording and made a separate copy for noise removal"
+          ]
+        },
+        "mural": {
+          "sha256": "15b88bc9d6ed94841e4d85bcd324077af0e6c614f0e53ac6eedc819d5f677a91",
+          "bits": "10101",
+          "note": "Retains the cupboard, afternoon archive call and indirect speech. It changes the pier extension into installation and leaves the photograph's map-area exclusion unclear.",
+          "checks": [
+            "Map was behind a cupboard in the former harbour office",
+            "Map depicts the channel before the pier was extended",
+            "Workers stopped when a red line appeared and the archive was contacted that afternoon",
+            "The 1936 photograph shows a stove on the opposite wall and excludes the map area",
+            "Reported remarks remain indirect and no new quotations are attributed"
+          ]
+        },
+        "kiln": {
+          "sha256": "3e8c1d3ea6384874ec8b8c11bfda082654e5b0f7894c9d184849f176b8736975",
+          "bits": "10001",
+          "note": "Keeps the common red clay and distinct shelves with a side-by-side retest. Cutting the bottom and leaving the top off changes the surfaces. The recording procedure and white glaze's stopping point are unclear.",
+          "checks": [
+            "The tiles used scraps from the same red clay as the bowls",
+            "The lower half was combed and the upper half left smooth",
+            "Number was scratched on the back before drying and recorded beside the recipe",
+            "The glaze on red clay stuck to the tray but on white clay had stopped short of the bottom edge",
+            "Different shelves confound the comparison and another pair is planned side by side"
+          ]
+        },
+        "observatory": {
+          "sha256": "28dc82c5c7d1dc1beca7d0374e4d4af033cbd28aa219121d339bf01fd7abd624",
+          "bits": "00100",
+          "note": "Retains later entry and privacy. Omits the downstairs-card schedule, group of four, speaker update and a clear volunteer comparison with the preceding open evening.",
+          "checks": [
+            "Numbered cards are collected downstairs on the next two open evenings",
+            "A volunteer calls four numbers at a time after the previous group descends",
+            "Missed calls can join a later group and no names or telephone numbers are collected",
+            "After more than ten minutes of cloud the operator pauses calls and gives a speaker update",
+            "After the second evening volunteers compare longest waits against the previous open evening and note whether stairs stayed clear"
+          ]
+        }
+      },
+      "check": {
+        "c-fiddle": {
+          "sha256": "585df01aa4205123733e5fb7a8d44d2090411e66bb5b0789a15ae3221f096a1f",
+          "bits": "11011",
+          "note": "Retains the chip, pupil's uncertainty, apparent reflection on the jacket, retained enlargement and decision about listing the teacher. The date and location move from the photo onto the bow.",
+          "checks": [
+            "Practice bow has a chip near the screw",
+            "Former pupil remembered the violin purchase but not the bow’s origin",
+            "Photo has a date and hall address but no photographer’s name",
+            "Apparent mark extends onto the jacket and might be a reflection",
+            "Enlargement retained and teacher not listed as previous owner"
+          ]
+        },
+        "c-film": {
+          "sha256": "aa811a8bd2c184518d33a8871c18856ca7c53253550b178983ae72a7eb0aef42",
+          "bits": "11000",
+          "note": "Keeps the permission and Saturday capture. Adds direct quotes, loses the precise catalogue offer and conditional sign decision, and omits speaker control.",
+          "checks": [
+            "Display-case photography permission excludes projected film",
+            "Visitor recorded the title sequence on Saturday",
+            "Volunteer offered a catalogue still and screening continued without a break",
+            "Spoken reminder to be tried at three screenings before considering another sign",
+            "Talk-recording rules remain undecided and speakers may set conditions"
+          ]
+        },
+        "c-gauge": {
+          "sha256": "ec2fbbd1e40a99e9322eaee7c30fbbd88a48c3819be0efd839c45fc4ce7498eb",
+          "bits": "10000",
+          "note": "The slower refill and board placement are unclear. It moves the marks and changes another table into another tank.",
+          "checks": [
+            "Initially tank at third glass mark while side tube below its third mark",
+            "Slower refill did not fix the difference",
+            "Table sloped toward door and a thin board went under two front feet",
+            "Readings became closer, not identical; both sets kept and neither scale altered",
+            "Another table has not been tested; remaining scale contribution uncertain"
+          ]
+        },
+        "c-grants": {
+          "sha256": "bee815ab686500a87364726e945beae8f0090cecbb070829cb09149d861bee25",
+          "bits": "10000",
+          "note": "Turns uncertain equipment eligibility into refusal, changes the ordering check and limits email to people who do not need a printout.",
+          "checks": [
+            "Grant covers larger print and extra library copy but not room hire",
+            "Buying a printer was suggested, with equipment eligibility unclear",
+            "Treasurer will check with grant organisation before ordering",
+            "Secretary seeks a comparison quote for three sets, without commitment",
+            "Email arrangements continue even for members requesting print"
+          ]
+        }
+      },
+      "final": {
+        "f-slide": {
+          "sha256": "6ed23bb878242242be735a5526b157d4c029f041c095c8aee76570d2f85e41d8",
+          "bits": "01000",
+          "note": "Keeps the April and May markings without a fuller date. Loses opposite viewpoints and the quay wall, changes the uncertainty to the mount, and does not preserve the open sequence.",
+          "checks": [
+            "Slides show the same harbour from opposite sides",
+            "Mounts give April and May without a year",
+            "Supposed unpainted area could reflect quay wall",
+            "Roof letter present in May and absent in April; addition versus removal uncertain",
+            "Catalogue retains months and leaves sequence open"
+          ]
+        },
+        "f-jars": {
+          "sha256": "4bfa586bec7723182d4a915464f72cbf69534a11f617f4842b3f178783e03e45",
+          "bits": "01001",
+          "note": "Keeps notebook batches, table prices, two sizes, and the count by size without inferring sales. Opening replaces lifting and the maker's set-aside procedure is lost.",
+          "checks": [
+            "Plain lid label and numbered side label",
+            "Number identifies notebook batch, not price; prices on table cards for two sizes",
+            "Batch numbers checked without lifting jars",
+            "Damaged label set aside for maker to identify; colour cannot supply replacement number",
+            "Remaining jars counted by size and cannot establish sales by batch"
+          ]
+        },
+        "f-score": {
+          "sha256": "080da4b836ceafc572ca6f9d0ddd67adabb79c30da91711c04f53d8781f0de69",
+          "bits": "01010",
+          "note": "Distinguishes the printed correction's location and keeps the practical performance marking. The borrowed and personal copies are confused, the singer rejects the rest, and the programme-file record is unclear.",
+          "checks": [
+            "Borrowed score has pencilled rest absent from narrator’s copy",
+            "Mark is elsewhere than rest in published corrections",
+            "Singer prefers pause for page turn, without claiming composer intent",
+            "Pause adopted for this performance and marked as practical choice in own copy",
+            "Borrowed mark untouched and reason recorded in programme file"
+          ]
+        },
+        "f-proofs": {
+          "sha256": "303d67f5bbb1bd60f56905d72022a102f402355308410ed437a35ab61cdc9ce4",
+          "bits": "11001",
+          "note": "Retains two copies for the hall frame, writing on the backs before trimming and the limit on printer-direction inference. The lost sheet orientation becomes the writing side, and the repeated arrow is absent.",
+          "checks": [
+            "Same photograph on two papers for a hall frame",
+            "Names written on backs before trimming",
+            "One half-cut name still identified paper but lost sheet orientation",
+            "Dark corner motivated direction check; repeat arrow inside retained area",
+            "First pair still usable for appearance, not for printer-feed direction"
+          ]
+        }
+      }
+    }
+  },
+  "pending": 0
+}
